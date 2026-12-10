@@ -1,3 +1,11 @@
+lingmo-initial-setup (1.5.1+lingmo5u1) unstable; urgency=medium
+
+  * Install the root helper as /usr/libexec/lingmo-initial-setup/finalize,
+    the path used by the systemd unit and documentation, so first-boot
+    account creation can start.
+
+ -- Lingmo OS Team <team@lingmo.org>  Fri, 11 Dec 2026 01:45:00 +0800
+
 lingmo-initial-setup (1.5.0+lingmo5u1) unstable; urgency=medium
 
   * Workspace version rotation: lingmo-installer-config is at PATCH 18, so
